@@ -73,9 +73,9 @@ Choose from the options below to install seq-lumen:
 
 1. Install the latest development version:
 
-   ```bash
-   pip install seq-lumen  # (or `uv add`)
-   ```
+    ```bash
+    pip install seq-lumen  # (or `uv add`)
+    ```
 
 ## Release notes
 
